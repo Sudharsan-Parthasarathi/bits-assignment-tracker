@@ -20,11 +20,18 @@ No coding or Node.js required — installation takes under **60 seconds**.
 ---
 
 ### Step 2: Enable Developer Mode & Load Unpacked
-1. Open a new tab in Chrome and type **`chrome://extensions`** in the address bar.
+1. Copy the extensions page URL below (click the **Copy** icon on the right), paste it into a new Chrome tab, and press **Enter** *(browsers block clicking `chrome://` links directly from GitHub for security)*:
+   ```text
+   chrome://extensions
+   ```
 2. Turn **ON** the **Developer mode** toggle in the top-right corner.
-3. Click **Load unpacked** in the top-left corner and select the extracted folder (the one containing `manifest.json`).
+3. Click **Load unpacked** in the top-left corner.
 
-![Step 1: Open chrome://extensions, turn on Developer mode, and click Load unpacked](./docs/images/step-1-load-unpacked.png)
+![Step 2a: Open chrome://extensions, turn on Developer mode, and click Load unpacked](./docs/images/step-1-load-unpacked.png)
+
+4. In the file picker, select the **entire extracted folder** (`bits-assignment-tracker-1.0.0-chrome`) and click **Select Folder**.
+
+![Step 2b: Select the entire extracted folder and click Select Folder](./docs/images/step-1b-select-folder.png)
 
 ---
 
