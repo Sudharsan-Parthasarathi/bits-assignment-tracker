@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 245" width="820" height="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="820" height="245" rx="14" fill="#0f172a"/>
+  <text x="28" y="36" fill="#f8fafc" font-size="16" font-weight="700">Step 3: Pin the Extension &amp; Sync Once on Coursera</text>
+  <text x="28" y="56" fill="#94a3b8" font-size="12">After this one-time visit, auto-sync updates your deadlines silently every 4 hours — no Coursera tab needed!</text>
+
+  <!-- Left panel: Pinning -->
+  <rect x="28" y="76" width="372" height="144" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="52" cy="100" r="12" fill="#4f46e5"/>
+  <text x="52" y="104" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">1</text>
+  <text x="72" y="104" fill="#f1f5f9" font-size="13" font-weight="600">Pin to Chrome Toolbar</text>
+
+  <rect x="46" y="120" width="336" height="36" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="62" y="142" fill="#94a3b8" font-size="11">coursera.org/...</text>
+  <rect x="272" y="126" width="26" height="24" rx="5" fill="#4f46e5"/>
+  <text x="285" y="142" fill="#fff" font-size="12" text-anchor="middle">✓</text>
+  <rect x="304" y="126" width="26" height="24" rx="5" fill="#334155" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="317" y="142" fill="#e2e8f0" font-size="12" text-anchor="middle">🧩</text>
+  <circle cx="356" cy="138" r="11" fill="#334155"/>
+  <text x="356" y="142" fill="#cbd5e1" font-size="10" text-anchor="middle">S</text>
+
+  <text x="46" y="178" fill="#cbd5e1" font-size="11">Click the puzzle icon (🧩) → click the Pin icon next to</text>
+  <text x="46" y="195" fill="#a5b4fc" font-size="11" font-weight="600">BITS Assignment Tracker</text>
+  <text x="184" y="195" fill="#cbd5e1" font-size="11">for 1-click access.</text>
+
+  <!-- Right panel: One-time sync -->
+  <rect x="420" y="76" width="372" height="144" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <circle cx="444" cy="100" r="12" fill="#10b981"/>
+  <text x="444" y="104" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">2</text>
+  <text x="464" y="104" fill="#f1f5f9" font-size="13" font-weight="600">Visit BITS Degree Home Once</text>
+
+  <rect x="438" y="120" width="336" height="36" rx="8" fill="#0f172a" stroke="#10b981"/>
+  <text x="452" y="142" fill="#34d399" font-size="10.5" font-weight="600">coursera.org/degrees/...-bits/home</text>
+
+  <text x="438" y="178" fill="#cbd5e1" font-size="11">Sign into Coursera and open your BITS Degree Home once.</text>
+  <text x="438" y="195" fill="#cbd5e1" font-size="11">All graded quizzes, exams, grades &amp; live sessions sync</text>
+  <text x="438" y="210" fill="#34d399" font-size="11" font-weight="600">automatically — zero passwords or API keys needed!</text>
+</svg>
