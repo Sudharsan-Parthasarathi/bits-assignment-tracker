@@ -11,9 +11,11 @@ A local-first, privacy-respecting Chrome Extension for students enrolled in the 
 No coding or Node.js required — installation takes under **60 seconds**.
 
 ### Step 1: Download & Extract the Extension
-1. Go to the [**Releases**](https://github.com/Sudharsan-Parthasarathi/bits-assignment-tracker/releases) page and download the latest `bits-assignment-tracker-*.zip` file.
-2. Right-click the `.zip` file and choose **Extract All...** (Windows) or double-click to unzip (macOS).
+1. Go to the [**Latest Release**](https://github.com/Sudharsan-Parthasarathi/bits-assignment-tracker/releases/latest) page and download **`bits-assignment-tracker-1.0.0-chrome.zip`** under **Assets** *(do **not** download `Source code (zip)` or click the green `<> Code` button)*.
+2. Right-click the downloaded `.zip` file and choose **Extract All...** (Windows) or double-click to unzip (macOS).
 3. Keep the extracted folder in a permanent location (for example, `Documents/bits-assignment-tracker`) — **do not delete it**, as Chrome loads the extension directly from this folder.
+
+![Step 1: Download bits-assignment-tracker-1.0.0-chrome.zip from Releases](./docs/images/step-0-download-release.png)
 
 ---
 
