@@ -15,7 +15,9 @@ No coding or Node.js required — installation takes under **60 seconds**.
 2. Right-click the downloaded `.zip` file and choose **Extract All...** (Windows) or double-click to unzip (macOS).
 3. Keep the extracted folder in a permanent location (for example, `Documents/bits-assignment-tracker`) — **do not delete it**, as Chrome loads the extension directly from this folder.
 
-![Step 1: Download bits-assignment-tracker-1.0.0-chrome.zip from Releases](./docs/images/step-0-download-release.png)
+![Step 1a: Download bits-assignment-tracker-1.0.0-chrome.zip from Releases](./docs/images/step-0-download-release.png)
+
+![Step 1b: Right-click the downloaded .zip file and click Extract All...](./docs/images/step-0b-extract-all.png)
 
 ---
 
